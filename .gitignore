@@ -1,0 +1,21 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (if you add npm packages)
+node_modules/
+npm-debug.log
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
